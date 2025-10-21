@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Sacha MONNINI</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background: #f5f5f5; 
+            color: #333;
+        }
+        .container { 
+            max-width: 850px; 
+            margin: 30px auto; 
+            background: white; 
+            box-shadow: 0 0 30px rgba(0,0,0,0.08);
+        }
+        
+        /* HEADER */
+        .header { 
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); 
+            color: white; 
+            padding: 35px 40px;
+            position: relative;
+        }
+        .header h1 { 
+            font-size: 32px; 
+            margin-bottom: 8px; 
+            font-weight: 600;
+        }
+        .header .title { 
+            font-size: 16px; 
+            opacity: 0.95; 
+            margin-bottom: 18px;
+            font-weight: 300;
+        }
+        .contact-info { 
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 8px; 
+            font-size: 13px;
+        }
+        .contact-info span { 
+            display: flex; 
+            align-items: center; 
+            gap: 8px;
+        }
+        
+        /* MAIN CONTENT */
+        .main { 
+            display: grid; 
+            grid-template-columns: 1fr 1.8fr; 
+        }
+        
+        /* SIDEBAR */
+        .sidebar { 
+            background: #f8fafc; 
+            padding: 35px 30px;
+            border-right: 1px solid #e2e8f0;
+        }
+        .sidebar .section { 
+            margin-bottom: 28px; 
+        }
+        .sidebar h2 { 
+            color: #1e3a8a; 
+            font-size: 18px; 
+            margin-bottom: 12px; 
+            padding-bottom: 8px;
+            border-bottom: 2px solid #3b82f6;
+            font-weight: 600;
+        }
+        .sidebar ul { 
+            list-style: none; 
+        }
+        .sidebar li { 
+            padding: 6px 0; 
+            color: #475569;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .sidebar li strong { 
+            color: #1e3a8a; 
+            display: block;
+            margin-bottom: 3px;
+        }
+        
+        /* CONTENT */
+        .content { 
+            padding: 35px 40px; 
+        }
+        .content .section { 
+            margin-bottom: 30px; 
+        }
+        .content h2 { 
+            color: #1e3a8a; 
+            font-size: 20px; 
+            margin-bottom: 15px; 
+            padding-bottom: 8px;
+            border-bottom: 2px solid #3b82f6;
+            font-weight: 600;
+        }
+        
+        /* OBJECTIF */
+        .objectif-box { 
+            background: #eff6ff; 
+            padding: 15px 18px; 
+            border-left: 4px solid #3b82f6;
+            font-size: 14px;
+            line-height: 1.7;
+            color: #1e40af;
+            margin-bottom: 5px;
+        }
+        
+        /* FORMATION / EXPERIENCE */
+        .item { 
+            margin-bottom: 18px;
+            padding-left: 15px;
+            border-left: 2px solid #e2e8f0;
+        }
+        .item h3 { 
+            color: #1e3a8a; 
+            font-size: 16px; 
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+        .item .meta { 
+            color: #64748b; 
+            font-size: 13px; 
+            font-style: italic; 
+            margin-bottom: 8px;
+        }
+        .item ul { 
+            margin-left: 18px;
+            margin-top: 6px;
+        }
+        .item li { 
+            margin: 4px 0; 
+            color: #475569; 
+            line-height: 1.6;
+            font-size: 14px;
+        }
+        
+        /* LANGUES & COMPETENCES */
+        .badge { 
+            display: inline-block; 
+            background: #dbeafe; 
+            color: #1e40af; 
+            padding: 4px 12px; 
+            border-radius: 12px; 
+            font-size: 13px;
+            margin: 4px 4px 4px 0;
+            font-weight: 500;
+        }
+        
+        .competence-item {
+            margin-bottom: 10px;
+        }
+        .competence-item strong {
+            color: #1e3a8a;
+            display: block;
+            margin-bottom: 4px;
+            font-size: 14px;
+        }
+        .competence-item p {
+            color: #64748b;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        
+        /* RESPONSIVE */
+        @media (max-width: 768px) { 
+            .main { grid-template-columns: 1fr; }
+            .sidebar { border-right: none; border-bottom: 1px solid #e2e8f0; }
+            .contact-info { grid-template-columns: 1fr; }
+        }
+        
+        @media print { 
+            body { background: white; }
+            .container { box-shadow: none; margin: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <div class="header">
+            <h1>Sacha MONNINI</h1>
+            <p class="title">Candidat Bac Général 2025 – Spécialités Mathématiques, Physique-Chimie, NSI</p>
+            <div class="contact-info">
+                <span>📧 sacha.monnini@yahoo.com</span>
+                <span>📱 07 67 77 52 57</span>
+                <span>📍 Châtenay-Malabry (92)</span>
+                <span>🎂 17 ans</span>
+            </div>
+        </div>
+        
+        <div class="main">
+            <!-- SIDEBAR -->
+            <div class="sidebar">
+                <!-- LANGUES -->
+                <div class="section">
+                    <h2>Langues</h2>
+                    <ul>
+                        <li><strong>Anglais</strong> Niveau B2</li>
+                        <li><strong>Espagnol</strong> Niveau B1</li>
+                    </ul>
+                </div>
+                
+                <!-- COMPÉTENCES -->
+                <div class="section">
+                    <h2>Compétences</h2>
+                    <ul>
+                        <li><strong>Informatique</strong></li>
+                        <li>• Développement web</li>
+                        <li>• Création de sites</li>
+                        <li>• Formation IA en autonomie</li>
+                        <li>• Cybersécurité (bases)</li>
+                        <li><br><strong>Outils</strong></li>
+                        <li>• Suite Office</li>
+                        <li>• Outils collaboratifs</li>
+                    </ul>
+                </div>
+                
+                <!-- SOFT SKILLS -->
+                <div class="section">
+                    <h2>Qualités</h2>
+                    <div class="competence-item">
+                        <strong>Persévérance & Autonomie</strong>
+                        <p>Pratique de l'escalade et sports de combat. Formation autodidacte en informatique.</p>
+                    </div>
+                    <div class="competence-item">
+                        <strong>Adaptabilité & Esprit d'équipe</strong>
+                        <p>8 ans de scoutisme, développement de compétences relationnelles et organisationnelles.</p>
+                    </div>
+                    <div class="competence-item">
+                        <strong>Motivation & Curiosité</strong>
+                        <p>Veille technologique constante, passion pour l'innovation et les nouvelles technologies.</p>
+                    </div>
+                </div>
+                
+                <!-- CERTIFICATIONS -->
+                <div class="section">
+                    <h2>Certifications</h2>
+                    <ul>
+                        <li><strong>BIA</strong></li>
+                        <li>Brevet d'Initiation Aéronautique (Mention TB)</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- CONTENT -->
+            <div class="content">
+                <!-- OBJECTIF -->
+                <div class="section">
+                    <h2>Objectif professionnel</h2>
+                    <div class="objectif-box">
+                        Passionné par l'informatique et les nouvelles technologies, je souhaite intégrer une formation d'excellence dans le domaine de l'ingénierie numérique. Mon parcours en NSI, mes expériences en cybersécurité et mes projets personnels témoignent de ma motivation à contribuer à l'innovation technologique de demain.
+                    </div>
+                </div>
+                
+                <!-- FORMATION -->
+                <div class="section">
+                    <h2>Formation</h2>
+                    
+                    <div class="item">
+                        <h3>Bac Général – En cours</h3>
+                        <p class="meta">Lycée Sophie Barat, Châtenay-Malabry | 2022 - 2025</p>
+                        <ul>
+                            <li><strong>Spécialités :</strong> Mathématiques, Physique-Chimie, NSI</li>
+                            <li><strong>Bac de Français :</strong> Validé</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="item">
+                        <h3>Brevet des Collèges</h3>
+                        <p class="meta">2022 | Mention Très Bien</p>
+                    </div>
+                </div>
+                
+                <!-- EXPÉRIENCE -->
+                <div class="section">
+                    <h2>Expérience professionnelle</h2>
+                    
+                    <div class="item">
+                        <h3>Stage Cybersécurité</h3>
+                        <p class="meta">Bouygues Telecom – Service Gouvernance Cybersécurité | 2 semaines (2023)</p>
+                        <ul>
+                            <li>Découverte des enjeux de la sécurité des systèmes d'information</li>
+                            <li>Observation des processus de gouvernance et de gestion des risques</li>
+                            <li>Sensibilisation aux bonnes pratiques en cybersécurité</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="item">
+                        <h3>Stage de découverte</h3>
+                        <p class="meta">RATP – Régie Autonome des Transports Parisiens | 1 semaine (3ème)</p>
+                        <ul>
+                            <li>Découverte du fonctionnement d'une grande infrastructure publique</li>
+                            <li>Observation des métiers techniques et logistiques</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="item">
+                        <h3>Extra-jobs & Bénévolat</h3>
+                        <p class="meta">Dans le cadre du scoutisme</p>
+                        <ul>
+                            <li>Emballages cadeaux chez Truffaut (période de Noël)</li>
+                            <li>Missions de jardinage et entretien d'espaces</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- RENCONTRES PROFESSIONNELLES -->
+                <div class="section">
+                    <h2>Rencontres & Événements professionnels</h2>
+                    <ul>
+                        <li><strong>Salon du Bourget</strong> – Découverte du secteur aéronautique</li>
+                        <li><strong>Safer Internet Day</strong> – Participation à la conférence</li>
+                        <li><strong>Forum des métiers</strong> – Exploration de parcours professionnels</li>
+                        <li><strong>Journées découverte :</strong> SGDSN, Microsoft, Bouygues Telecom (Data Marketing)</li>
+                    </ul>
+                </div>
+                
+                <!-- ACTIVITÉS EXTRA-SCOLAIRES -->
+                <div class="section">
+                    <h2>Activités extra-scolaires</h2>
+                    
+                    <div class="item">
+                        <h3>Scoutisme (8 ans)</h3>
+                        <p class="meta">Engagement associatif</p>
+                        <p>Développement du sens des responsabilités, travail d'équipe, organisation d'événements et actions solidaires.</p>
+                    </div>
+                    
+                    <div class="item">
+                        <h3>Sports</h3>
+                        <ul>
+                            <li><strong>Escalade</strong> – Pratique régulière, développement de la persévérance</li>
+                            <li><strong>Sports de combat</strong> – Krav Maga, Jiu-Jitsu Brésilien</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="item">
+                        <h3>Musique</h3>
+                        <p>Violoncelle (8 ans de pratique)</p>
+                    </div>
+                </div>
+                
+                <!-- CENTRES D'INTÉRÊT -->
+                <div class="section">
+                    <h2>Centres d'intérêt</h2>
+                    <ul>
+                        <li><strong>Informatique & Technologies :</strong> Création de sites web, apprentissage de l'IA, veille technologique</li>
+                        <li><strong>Culture générale :</strong> Documentaires historiques, reportages d'actualité</li>
+                        <li><strong>Lectures :</strong> Biographie De Gaulle, romans historiques, ouvrages de Fabien Olicard</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
